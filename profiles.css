@@ -1,0 +1,9 @@
+.studentBar{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px;padding:20px 12px;margin:24px auto;border-radius:24px;background:white;box-shadow:0 4px 16px #4420800b;border:2px solid #ece3fc}
+.studentBar label{display:flex;align-items:center;flex-wrap:wrap;justify-content:center;gap:10px;font-weight:950;max-width:100%}
+.studentBar select,.studentBox input{font:inherit;color:#421e76;background:#faf7ff;border:2px solid #e0d1ff;padding:10px;border-radius:14px;max-width:min(240px,70vw)}
+.studentBox label{display:block;text-align:left;margin-bottom:14px}
+.studentBox input{display:block;width:100%;max-width:100%}
+.studentBox h2{font-size:1.5rem;margin:0}
+.studentBox h2:after,.studentBox h2:before{display:none}
+.studentBar small{width:100%;text-align:center}
+@media(max-width:600px){.studentBar label{width:100%}.studentBar .secondary{padding:10px;font-size:.92rem}}

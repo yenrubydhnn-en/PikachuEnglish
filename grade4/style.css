@@ -1,0 +1,6 @@
+.icon4{display:block;width:100%;height:auto;aspect-ratio:1;stroke:none;pointer-events:none}.project{padding:14px;border-radius:14px}
+.panel .flash{flex-basis:190px}.flash b{font-size:1.2rem}.project{background:#fff7d7;margin:22px auto;line-height:1.55}
+.question.write,.question.situation,.question.fix{font-size:clamp(1.1rem,3.2vw,1.45rem);line-height:1.65;white-space:pre-line}
+.panel .task3 input{width:min(100%,540px)}.panel button.line{overflow-wrap:anywhere}.panel .options em{color:#bd204b}
+.arcade a span{min-width:0}.unit h3{overflow-wrap:anywhere}.arcade .gc{overflow-wrap:anywhere}
+@media(max-width:600px){.panel .flash{flex-basis:44%;padding-inline:6px}.flash b{font-size:1rem;overflow-wrap:anywhere}.panel .flash small{font-size:.92rem}.hero2 h1{font-size:1.55rem}.unit h3{font-size:1.15rem}}

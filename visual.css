@@ -1,0 +1,14 @@
+.illustration{display:grid;place-items:center;width:min(184px,52vw);aspect-ratio:1;margin:10px auto;container-type:inline-size;line-height:1.2}
+.illustration img,.illustration svg.sprite{width:100%;max-width:100%;display:block;height:auto;border-radius:8%}
+.illustration .charV,.illustration .calV{font-size:42px;font-size:48cqi;color:#422580;font-weight:1000;white-space:nowrap}
+.illustration .calV{width:80%;border:2px solid #ddd0f8;border-top:16cqi solid #f3626c;background:white;border-radius:12%;text-align:center}
+.illustration .charV{font-size:40cqi}.illustration .charV.longV{font-size:26cqi}
+.clueV{display:block;letter-spacing:.08em;overflow-wrap:anywhere;margin-bottom:16px}
+.task3.options:has(.illustration){display:grid;grid-template-columns:repeat(3,minmax(0,165px));align-items:stretch}
+.task3.options:has(.illustration):has(button:nth-child(4)){grid-template-columns:repeat(2,minmax(0,159px))}
+.task3 .opt:has(.illustration){min-width:0;padding:7px}
+.opt .illustration{width:100%;margin:0}.flash .illustration{width:82px;margin:0 auto}
+.question.find{font-size:clamp(1.4rem,3vw,2rem);font-weight:1000}
+.line .illustration{width:80px}.panel .options .opt{overflow-wrap:anywhere}
+.unit .illustration,.listenPic .illustration{width:100%;margin:0}.unit .illustration .charV{font-size:50cqi}.panel button.line{white-space:normal;max-width:100%}.task3 .opt{max-width:100%}
+.illustration .art2,.options .illustration .art2{width:100%;height:auto;aspect-ratio:1}.illustration .art2 img{width:auto;max-width:none;border-radius:0}.illustration .art2 span{display:block}
